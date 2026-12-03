@@ -1,0 +1,8 @@
+{
+  "name": "ref-revitalizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Upload a basketball clip and get the call: foul, shouldn't be a foul, or good no-call (NFHS rules).",
+  "engines": { "node": ">=18" }
+}
